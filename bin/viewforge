@@ -1,0 +1,9 @@
+#!/bin/sh
+# Launch ViewForge as an isolated Neovim application profile.
+set -eu
+
+NVIM_APPNAME=viewforge
+export NVIM_APPNAME
+
+exec nvim "$@"
+
